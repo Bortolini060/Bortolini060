@@ -1,5 +1,5 @@
 ## Hi there! 
-⚡ My name is Eduardo Bortolini, i am studying computer science, i study at instituto federal catarinense, located in Fraiburgo-Sc. <break>
+⚡ My name is Eduardo Bortolini, i am studying computer science, i study at instituto federal catarinense, located in Fraiburgo-Sc.
 🥋 Judo and brazillian jiu jitsu athlete.
 🫡 I like the opportunities in my course.
 🔜 Future software engineer.
