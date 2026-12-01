@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hi there! 
+⚡ My name is Eduardo Bortolini, i am studying computer science, i study at instituto federal catarinense, located in Fraiburgo-Sc.
+🥋 Judo and brazillian jiu jitsu athlete.
+🫡 I like the opportunities in my course.
+🔜 Future software engineer.
 
 <!--
 **Bortolini060/Bortolini060** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
